@@ -29,12 +29,8 @@ Here are some ideas to get you started:
 
 我的博客：[blog](https://waylon06.github.io/)
 
-![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,jquery,nodejs,vite,webpack,md,java,spring,maven,mysql,vue,git,github,idea,vscode,androidstudio,instagram,postman,linux,nginx,powershell)
+![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,jquery,nodejs,vite,webpack,md,java,spring,maven,mysql,vue,git,github,idea,python,vscode,androidstudio,instagram,postman,linux,nginx,powershell)
 
 <div>
-<a href="https://github.com/zhoufanglu">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=waylon06&show_icons=true&theme=radical"/>
-</a>
-
 <img align="right" src="https://github-readme-stats.vercel.app/api?username=Waylon06&show_icons=true&hide_border=true&icon_color=586069&title_color=a0a9af&rank_icon=github&hide=contribs">
 </div>  
