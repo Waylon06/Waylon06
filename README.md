@@ -36,7 +36,5 @@ Here are some ideas to get you started:
   <img height="160" src="https://github-readme-stats.vercel.app/api?username=waylon06&show_icons=true&theme=radical"/>
 </a>
 
-<a href="https://github.com/zhoufanglu">
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=waylon06&layout=compact&theme=Gradient&bg_color=30,ff758c,e4efe9&text_color=black&title_color=29323c"/>
-</a>
+<img align="right" src="https://github-readme-stats.vercel.app/api?username=Waylon06&show_icons=true&hide_border=true&icon_color=586069&title_color=a0a9af&rank_icon=github&hide=contribs">
 </div>  
