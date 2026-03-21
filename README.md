@@ -32,5 +32,5 @@ Here are some ideas to get you started:
 ![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,jquery,nodejs,vite,webpack,md,java,spring,maven,mysql,vue,git,github,idea,python,vscode,androidstudio,instagram,postman,linux,nginx,powershell)
 
 <div>
-<img align="right" src="https://github-readme-stats.vercel.app/api?username=Waylon06&show_icons=true&hide_border=true&icon_color=586069&title_color=a0a9af&rank_icon=github&hide=contribs">
+  <img align="center" src="https://github-readme-stats.vercel.app/api?username=Waylon06&show_icons=true&hide_border=true&icon_color=586069&title_color=a0a9af&rank_icon=github&hide=contribs">
 </div>  
