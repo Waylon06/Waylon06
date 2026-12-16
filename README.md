@@ -1,33 +1,27 @@
-### Welcome to my homepage 👋
+# Hi, I'm Waylon Wong
 
-### I'm Waylon Wong ✨
+Full-stack developer moving into **AI application engineering** — building products that put large language models to work in real workflows.
 
-- 🔭 A student majoring in computer science and technology ✌️
+- 🎓 Master's student in Computer Science, Universiti Putra Malaysia (graduating soon)
+- 💼 9 months of front-end development internship experience in Chengdu, China
+- 🔭 Currently building: AI document Q&A with RAG (retrieval-augmented generation)
+- 🌱 Currently learning: LLM application architecture, AWS, PTE English
+- 📫 Reach me: wowaylon@gmail.com
 
-- 💬 Ask me about my projects or some funny questions contact me with [waylon06@qq.com](mailto:waylon06@qq.com)
+## Tech Stack
 
-- 😄I'm very happy to learn new knowledge or learn about funny project , if u have good project , u can contact me and we can cooperate to complete it 👍
+**Frontend:** React · Vue 3 · TypeScript · uni-app
+**Backend:** Node.js · Java / Spring Boot · Python · Express
+**Data:** MySQL · Redis · FAISS (vector search)
+**AI:** LLM APIs · Embeddings · RAG pipelines · SentenceTransformers
+**Tools:** Git · Docker · Linux · Nginx · Vite · Webpack
 
-- 😁I like make new friends, let's improve our programming ability
+## Featured Projects
 
+- **[ChatPDF](https://github.com/Waylon06/ChatPDF)** — Upload a PDF and ask questions about it. Built with Python, Streamlit, SentenceTransformers embeddings and FAISS semantic retrieval, with source chunks shown for every answer.
+- **[BookStore](https://github.com/Waylon06/BookStore)** — Online bookstore with recommendation, cart and order management. Vue + Spring Boot + MySQL + Redis.
+- **[Alumni Website](https://github.com/Waylon06/Alumni_Website)** — Alumni community platform with events, announcements and admin dashboard with data visualisation. Vue 3 + Spring Boot + ECharts.
 
+## About
 
-<!--
-**Waylon06/Waylon06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-我的博客：[blog](https://waylon06.github.io/)
-
-![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,jquery,nodejs,vite,webpack,md,java,spring,maven,mysql,vue,git,github,idea,python,vscode,androidstudio,instagram,postman,linux,nginx,powershell)
-
+I started with front-end development, grew into full-stack work across Vue/React and Java/Node backends, and now focus on the layer where software meets AI: turning LLM capabilities into reliable, usable products. Based in Malaysia, heading to Australia in 2027.
