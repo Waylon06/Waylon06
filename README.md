@@ -1,4 +1,4 @@
-# Hi, I'm Waylon Wong
+# Hi, I'm Waylon Wang
 
 Full-stack developer moving into **AI application engineering** — building products that put large language models to work in real workflows.
 
